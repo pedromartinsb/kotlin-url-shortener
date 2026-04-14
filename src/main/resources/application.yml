@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: url-shortener
+  data:
+    mongodb:
+      uri: mongodb://urlshortener:urlshortener@localhost:27017/urlshortener?authSource=urlshortener
+
+server:
+  port: 8082
